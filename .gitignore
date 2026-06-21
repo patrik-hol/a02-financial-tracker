@@ -1,0 +1,9 @@
+# Build artifacts
+build/
+*.o
+
+# Compiled executable
+release/fintrack
+
+# Distribution archive
+dist/fintrack.zip

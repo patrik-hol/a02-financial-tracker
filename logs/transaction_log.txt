@@ -1,0 +1,7 @@
+# Format: TYPE|DESCRIPTION|AMOUNT
+# TYPE: INC (Income) or EXP (Expense)
+# AMOUNT: Positive decimal number
+
+INC|Freelance Project|250.00
+EXP|Phone Bill|-45.00
+EXP|Electricity Bill|-100.00
